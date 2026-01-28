@@ -1,0 +1,201 @@
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/raleway-v37-latin-regular.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-700 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/raleway-v37-latin-700.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background-color: hsl(229, 57%, 11%);
+  min-height: 100vh;
+}
+
+
+#bg-mobile {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#bg-desktop {
+  display: none;
+}
+
+.container {
+  min-height: 100vh;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.container1 {
+  background-color: hsl(228, 56%, 26%);
+  width: 100%;
+  max-width: 20rem;
+  padding: 2rem;
+  border-radius: 10px 100px 10px 10px;
+}
+
+#Fylo {
+  margin-bottom: 2rem;
+}
+
+.logo {
+  display: flex;
+  gap: 1rem;
+}
+
+.logo img {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background-color: hsl(229, 57%, 11%);
+}
+
+.container2 {
+  position: relative;
+  background-color: hsl(228, 56%, 26%);
+  width: 100%;
+  max-width: 20rem;
+  padding: 2rem;
+  border-radius: 10px;
+  color: hsl(243, 100%, 93%);
+  text-align: center;
+}
+
+.container2 p {
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.bar {
+  height: 14px;
+  background-color: hsl(229, 57%, 11%);
+  border-radius: 999px;
+  padding: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.progress_bar {
+  height: 100%;
+  width: 81.5%;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    hsl(6, 100%, 80%),
+    hsl(335, 100%, 65%)
+  );
+  position: relative;
+}
+
+/* progress dot */
+.progress_bar::after {
+  content: "";
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 10px;
+  height: 10px;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.storage {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.storage_left {
+  position: absolute;
+  bottom: 7rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: white;
+  color: black;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.storage_left h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.storage_left p {
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  color: hsl(229, 7%, 55%);
+}
+
+
+.attribution {
+    position: absolute;
+    bottom: 2rem;
+    color: hsl(335, 100%, 65%);
+}
+
+a {
+    color: hsl(6, 100%, 80%);
+}
+@media (min-width : 400px) {
+
+body {
+    background-image: url("images/bg-desktop.png");
+    background-repeat: no-repeat;
+    background-position: center calc(100% + 100px);
+    background-size: contain;
+  }
+
+#bg-mobile {
+  display: none;
+}
+
+.container {
+  flex-direction: row;
+}
+
+.container2 {
+  max-width: 30rem;
+  text-align: left;
+}
+
+.storage_left {
+  bottom: 21.5rem;
+  left: 71%;
+}
+
+}
